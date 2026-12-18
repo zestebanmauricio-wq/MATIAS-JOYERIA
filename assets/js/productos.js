@@ -194,4 +194,43 @@ const PRODUCTOS = [
     etiqueta: "Para regalar",
     fotos: ["assets/img/productos/dije-clover-rojo/01.jpg"],
   },
+  {
+    codigo: "MJ-13",
+    nombre: "Manilla dije clover verde · hilo dorado",
+    categoria: "Con dije",
+    precio: null,
+    descripcion: "Trébol de cuatro hojas con piedra verde sobre tejido dorado, con hilo dorado ajustable.",
+    historia:
+      "El trébol de cuatro hojas es el amuleto de la buena suerte por excelencia: cada hoja representa fe, esperanza, amor y suerte. Aquí el tejido y el hilo también son dorados, así que la pieza se ve como una joya completa de un solo tono.",
+    ocasion:
+      "Ideal para exámenes, entrevistas, proyectos nuevos o para quien quiere un empujón de suerte sin dejar el dorado. Regalo favorito para amigas, hijas y compañeras.",
+    etiqueta: "Nuevo",
+    fotos: ["assets/img/productos/dije-clover-verde-dorado/01.jpg"],
+  },
+  {
+    codigo: "MJ-14",
+    nombre: "Manilla dije de cruz · hilo rojo",
+    categoria: "Con dije",
+    precio: null,
+    descripcion: "Dije de cruz en oro laminado 18k con balines a los lados, tejido sobre hilo rojo.",
+    historia:
+      "La cruz es el símbolo de fe más conocido: representa protección, bendición y la confianza de que no se camina solo. En oro laminado 18k sobre hilo rojo, se lleva como un recordatorio diario de fe y resguardo.",
+    ocasion:
+      "Regalo tradicional para bautizos, primeras comuniones, confirmaciones y cumpleaños. También para quien viaja o empieza una etapa y quiere llevar su fe puesta.",
+    etiqueta: "",
+    fotos: ["assets/img/productos/dije-cruz-rojo/01.jpg", "assets/img/productos/dije-cruz-rojo/02.jpg"],
+  },
+  {
+    codigo: "MJ-15",
+    nombre: "Manilla dije de cruz · hilo negro",
+    categoria: "Con dije",
+    precio: null,
+    descripcion: "Dije de cruz en oro laminado 18k con balines dorados, tejido sobre hilo negro.",
+    historia:
+      "La misma cruz de fe y protección, ahora sobre hilo negro: un contraste sobrio que la vuelve elegante y fácil de combinar con cualquier estilo.",
+    ocasion:
+      "Para el diario, para el trabajo o como regalo para hombres y mujeres que prefieren algo discreto. Ideal también para bautizos, confirmaciones y primeras comuniones.",
+    etiqueta: "",
+    fotos: ["assets/img/productos/dije-cruz-negro/01.jpg"],
+  },
 ];
