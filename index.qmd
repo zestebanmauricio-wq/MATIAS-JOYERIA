@@ -1,0 +1,202 @@
+---
+pagetitle: "Matías Joyería · Oro laminado 18k"
+---
+
+<!-- ===================== HERO ===================== -->
+```{=html}
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Oro laminado 18k · Hecho a mano</span>
+      <h1>Joyas que <em class="oro-texto">brillan</em><br>todos los días.</h1>
+      <p class="lead">
+        En Matías Joyería cada manilla se teje a mano con balines de oro laminado 18k
+        de la mejor calidad. Diseños finos, resistentes y con garantía real:
+        si tu joya cambia de tonalidad, la respaldamos.
+      </p>
+      <div class="hero-cta">
+        <a href="#catalogo" class="btn-oro"><i class="bi bi-gem"></i> Ver catálogo</a>
+        <a href="#" data-wa class="btn-oro-outline"><i class="bi bi-whatsapp"></i> Escríbenos</a>
+      </div>
+      <div class="hero-sellos">
+        <span><i class="bi bi-shield-check"></i> Garantía 1 año</span>
+        <span><i class="bi bi-truck"></i> Envíos nacionales</span>
+        <span><i class="bi bi-award"></i> Oro laminado 18k</span>
+      </div>
+    </div>
+    <div class="hero-logo">
+      <img src="assets/img/logo.png" alt="Matías Joyería">
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FRANJA CONFIANZA ===================== -->
+<section class="franja">
+  <div class="wrap">
+    <div class="franja-item reveal">
+      <i class="bi bi-patch-check"></i>
+      <div><strong>1 año de garantía</strong><small>Tonalidad, hilo y nudos</small></div>
+    </div>
+    <div class="franja-item reveal">
+      <i class="bi bi-gem"></i>
+      <div><strong>Variedad de dijes</strong><small>Y estilos de nudos</small></div>
+    </div>
+    <div class="franja-item reveal">
+      <i class="bi bi-truck"></i>
+      <div><strong>Envíos nacionales</strong><small>A todo Colombia</small></div>
+    </div>
+    <div class="franja-item reveal">
+      <i class="bi bi-award"></i>
+      <div><strong>Oro laminado 18k</strong><small>De la mejor calidad</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CATÁLOGO ===================== -->
+<section class="seccion" id="catalogo">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow" style="text-align:center">Nuestra colección</div>
+      <h2 class="seccion-titulo"><span class="oro-texto">Catálogo</span></h2>
+      <div class="linea-oro"></div>
+      <p class="seccion-sub">Cada pieza se elige contigo: dije, color de hilo y estilo de nudo. Toca una manilla para ver su significado, ocasiones ideales y pedirla por WhatsApp.</p>
+    </div>
+    <div class="filtros" id="filtros"></div>
+    <div class="grid-productos" id="grid-productos"></div>
+    <p class="catalogo-nota reveal">
+      ¿No ves el diseño que buscas? Escríbenos: tenemos <strong style="color:var(--oro);font-weight:500">variedad de dijes y estilos de nudos</strong> para armar tu manilla a tu gusto.
+    </p>
+  </div>
+</section>
+
+<!-- ===================== GARANTÍAS ===================== -->
+<section class="seccion" id="garantias">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow" style="text-align:center">Compra con confianza</div>
+      <h2 class="seccion-titulo">Nuestras <span class="oro-texto">garantías</span></h2>
+      <div class="linea-oro"></div>
+      <p class="seccion-sub">No es solo una joya bonita: es una joya que respaldamos.</p>
+    </div>
+
+    <div class="grid-garantias">
+      <div class="tarjeta-garantia reveal tarjeta-garantia-ancha">
+        <span class="num">01</span>
+        <i class="bi bi-shield-check"></i>
+        <h3>Garantía de 1 año</h3>
+        <p>Nuestros balines y dijes son de oro laminado 18k de la mejor calidad y cuentan con <strong style="color:var(--texto);font-weight:400">1 año de garantía por cambio de tonalidad natural</strong>. Esa garantía incluye, durante todo el año, el <strong style="color:var(--texto);font-weight:400">cambio de hilo gratis</strong>: puedes cambiar el color y elegir un estilo de nudo diferente.</p>
+        <ul class="lista-check">
+          <li><i class="bi bi-check2"></i> Cambio de tonalidad natural de balines y dijes</li>
+          <li><i class="bi bi-check2"></i> Cambio de hilo gratis: color y estilo de nudo</li>
+          <li><i class="bi bi-check2"></i> Atención directa por WhatsApp</li>
+        </ul>
+      </div>
+      <div class="tarjeta-garantia reveal">
+        <span class="num">02</span>
+        <i class="bi bi-gem"></i>
+        <h3>Variedad de dijes</h3>
+        <p>Desde los clásicos que nunca fallan —San Benito, el dólar, el trébol de la suerte o el caballo— hasta piezas para armar a tu gusto. Tú eliges el dije y nosotros lo montamos a mano.</p>
+      </div>
+      <div class="tarjeta-garantia reveal">
+        <span class="num">03</span>
+        <i class="bi bi-bezier2"></i>
+        <h3>Estilos de nudos</h3>
+        <p>Tejido en trenza, espaciado, con separadores o nudo plano: hay varios estilos y colores de hilo. Si quieres estrenar tu manilla con otro tejido, lo hacemos.</p>
+      </div>
+      <div class="tarjeta-garantia reveal tarjeta-garantia-ancha">
+        <span class="num">04</span>
+        <i class="bi bi-truck"></i>
+        <h3>Envíos nacionales</h3>
+        <p>Llevamos tu Matías Joyería a cualquier ciudad de Colombia, bien empacada y con seguimiento. Coordinamos todo por WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CÓMO COMPRAR ===================== -->
+<section class="seccion" id="como-comprar" style="background:#0a0a0a">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow" style="text-align:center">Así de fácil</div>
+      <h2 class="seccion-titulo">¿Cómo <span class="oro-texto">comprar</span>?</h2>
+      <div class="linea-oro"></div>
+      <p class="seccion-sub">Sin tienda física ni complicaciones: te atendemos directamente por WhatsApp.</p>
+    </div>
+    <div class="pasos">
+      <div class="paso reveal">
+        <div class="n">1</div>
+        <h3>Elige tu pieza</h3>
+        <p>Explora el catálogo. Si quieres personalizar el dije, el color del hilo o el nudo, también lo hacemos.</p>
+      </div>
+      <div class="paso reveal">
+        <div class="n">2</div>
+        <h3>Escríbenos</h3>
+        <p>Toca la manilla que te gusta y luego “Pedir por WhatsApp”: el mensaje se abre con el nombre, la referencia y el precio de la pieza. Te confirmamos disponibilidad y envío.</p>
+      </div>
+      <div class="paso reveal">
+        <div class="n">3</div>
+        <h3>Recíbela en casa</h3>
+        <p>Hacemos tu pedido y lo enviamos a tu ciudad. Activamos tu garantía de 1 año desde la entrega.</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:2.8rem" class="reveal">
+      <a href="#" data-wa class="btn-oro"><i class="bi bi-whatsapp"></i> Hacer mi pedido</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PREGUNTAS ===================== -->
+<section class="seccion" id="preguntas">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow" style="text-align:center">Resolvemos tus dudas</div>
+      <h2 class="seccion-titulo">Preguntas <span class="oro-texto">frecuentes</span></h2>
+      <div class="linea-oro"></div>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>¿Qué es el oro laminado 18k?</summary>
+        <p>Es una joya con una base metálica cubierta por varias capas de oro de 18 kilates, mucho más resistente que el baño de oro convencional y con un color duradero. En Matías Joyería trabajamos con oro laminado 18k de la mejor calidad.</p>
+      </details>
+      <details>
+        <summary>¿Qué cubre la garantía de 1 año?</summary>
+        <p>La garantía de 1 año cubre el cambio de tonalidad natural de los balines y dijes, e incluye el cambio de hilo gratis durante ese mismo año: puedes cambiar el color y elegir un estilo de nudo diferente.</p>
+      </details>
+      <details>
+        <summary>¿Puedo elegir el color del hilo y el tipo de nudo?</summary>
+        <p>Sí. Tenemos variedad de colores de hilo y estilos de nudos. Al escribirnos te mostramos las opciones para que tu manilla quede como te gusta.</p>
+      </details>
+      <details>
+        <summary>¿Hacen envíos a todo el país?</summary>
+        <p>Sí, hacemos envíos nacionales a cualquier ciudad de Colombia. El valor del envío y la transportadora se te confirman por WhatsApp según tu ubicación.</p>
+      </details>
+      <details>
+        <summary>¿Cómo cuido mi manilla?</summary>
+        <p>Evita el contacto con perfumes, cremas, cloro y agua de mar; quítatela para dormir, bañarte o hacer ejercicio. Guárdala seca en su bolsita. Así conserva su brillo y el hilo se mantiene firme por más tiempo.</p>
+      </details>
+      <details>
+        <summary>¿Cómo hago mi pedido?</summary>
+        <p>Elige la pieza en el catálogo, ábrela para ver su detalle y toca “Pedir por WhatsApp”; también puedes escribirnos directo. Te confirmamos disponibilidad, precio y envío, y armamos tu pedido.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA FINAL ===================== -->
+<section class="cta-final">
+  <div class="wrap">
+    <img src="assets/img/logo.png" alt="Matías Joyería" class="logo-mini">
+    <h2>Tu próxima joya te <span class="oro-texto">espera</span></h2>
+    <p>Escríbenos por WhatsApp y con gusto te asesoramos para elegir tu manilla o dije ideal.</p>
+    <a href="#" data-wa class="btn-oro"><i class="bi bi-whatsapp"></i> Escribir por WhatsApp</a>
+  </div>
+</section>
+
+<!-- Botón flotante de WhatsApp -->
+<a href="#" data-wa class="wa-flotante" aria-label="Escribir por WhatsApp" title="Escríbenos por WhatsApp">
+  <i class="bi bi-whatsapp"></i>
+</a>
+```
+
+<script src="assets/js/productos.js"></script>
+<script src="assets/js/app.js"></script>

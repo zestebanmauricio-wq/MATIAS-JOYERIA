@@ -1,0 +1,53 @@
+lang: es
+
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/fonts/
+    - assets/img/
+    - assets/js/
+
+website:
+  title: "Matías Joyería"
+  favicon: assets/img/favicon.png
+  description: "Manillas y dijes de oro laminado 18k. Garantía de 1 año, cambio de hilo gratis y envíos nacionales."
+  search: false
+  site-url: ""
+  navbar:
+    background: "#080808"
+    foreground: "#e8c96a"
+    pinned: true
+    logo: assets/img/logo.png
+    logo-height: 40px
+    left:
+      - text: "Catálogo"
+        href: "#catalogo"
+      - text: "Garantías"
+        href: "#garantias"
+      - text: "Cómo comprar"
+        href: "#como-comprar"
+      - text: "Preguntas"
+        href: "#preguntas"
+    right:
+      - text: "WhatsApp"
+        href: "https://wa.me/573000000000"
+        aria-label: "Escribir por WhatsApp"
+  page-footer:
+    background: "#050505"
+    border: true
+    left: "© 2026 Matías Joyería · Oro laminado 18k"
+    right: "Hecho con amor en Colombia"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - assets/css/estilos.scss
+    css: assets/css/joys.css
+    toc: false
+    anchor-sections: false
+    smooth-scroll: true
+    include-in-header:
+      - assets/head.html
+    body-classes: ""
