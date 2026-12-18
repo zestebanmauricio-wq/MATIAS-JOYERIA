@@ -16,7 +16,15 @@ function escapar(t) {
   return String(t || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
-function fotosDe(p) {
+let varianteActual = 0;
+function tieneVariantes(p) {
+  return Array.isArray(p.variantes) && p.variantes.length > 0;
+}
+function fotosDe(p, vi) {
+  if (tieneVariantes(p)) {
+    const v = p.variantes[Math.min(vi ?? varianteActual, p.variantes.length - 1)];
+    return (v && v.fotos) || [];
+  }
   if (Array.isArray(p.fotos) && p.fotos.length) return p.fotos;
   if (p.foto) return [p.foto];
   return [];
@@ -24,16 +32,19 @@ function fotosDe(p) {
 
 /* ---------------- Tarjeta del catálogo ---------------- */
 function tarjetaProducto(p, i) {
-  const fotos = fotosDe(p);
+  const fotos = fotosDe(p, 0);
   const foto = fotos.length
     ? `<img src="${escapar(fotos[0])}" alt="${escapar(p.nombre)}" loading="lazy">`
     : `<div class="marca-agua"><img src="assets/img/logo.png" alt=""><small>Foto próximamente</small></div>`;
   const etiqueta = p.etiqueta ? `<span class="tarjeta-etiqueta">${escapar(p.etiqueta)}</span>` : "";
+  const colores = tieneVariantes(p)
+    ? `<span class="tarjeta-colores"><i class="bi bi-palette"></i> ${p.variantes.length} colores</span>` : "";
   return `
     <article class="tarjeta reveal" data-categoria="${escapar(p.categoria)}" data-idx="${i}" tabindex="0" role="button" aria-label="Ver ${escapar(p.nombre)}">
       <div class="tarjeta-foto">
         ${etiqueta}
         ${foto}
+        ${colores}
         <span class="ver-detalle"><i class="bi bi-zoom-in"></i> Ver detalle</span>
       </div>
       <div class="tarjeta-cuerpo">
@@ -108,6 +119,7 @@ function crearModal() {
           <div class="modal-ref" id="mf-ref"></div>
           <h2 class="modal-nombre" id="mf-nombre"></h2>
           <div class="modal-precio" id="mf-precio"></div>
+          <div class="modal-variantes" id="mf-variantes"></div>
           <p class="modal-desc" id="mf-desc"></p>
           <div class="modal-bloque">
             <h4><i class="bi bi-bookmark-star"></i> Significado</h4>
@@ -157,12 +169,48 @@ function moverFoto(dir) {
   if (n > 1) mostrarFoto(fotoActual + dir);
 }
 
+function pintarVariantes(p) {
+  const cont = document.getElementById("mf-variantes");
+  const wa = document.getElementById("mf-wa");
+  if (!tieneVariantes(p)) {
+    cont.style.display = "none";
+    cont.innerHTML = "";
+    wa.href = linkWhatsApp(CONFIG.mensajeProducto(p));
+    return;
+  }
+  cont.style.display = "flex";
+  cont.innerHTML =
+    `<span class="modal-var-label">Color de hilo:</span>` +
+    p.variantes.map((v, i) =>
+      `<button type="button" class="var-chip${i === varianteActual ? " activo" : ""}" data-var="${i}">${escapar(v.nombre)}</button>`
+    ).join("");
+  cont.querySelectorAll(".var-chip").forEach((b) =>
+    b.addEventListener("click", () => {
+      varianteActual = Number(b.dataset.var);
+      pintarVariantes(p);
+      const fotos = fotosDe(p);
+      const thumbs = document.getElementById("mf-thumbs");
+      thumbs.innerHTML = fotos.map((f, i) =>
+        `<img src="${escapar(f)}" alt="Foto ${i + 1}" data-i="${i}" class="${i === 0 ? "activa" : ""}">`
+      ).join("");
+      thumbs.style.display = fotos.length > 1 ? "flex" : "none";
+      thumbs.querySelectorAll("img").forEach((t) =>
+        t.addEventListener("click", () => mostrarFoto(Number(t.dataset.i)))
+      );
+      mostrarFoto(0);
+    })
+  );
+  const nombreVar = p.variantes[varianteActual] ? p.variantes[varianteActual].nombre : "";
+  wa.href = linkWhatsApp(CONFIG.mensajeProducto(p, nombreVar));
+}
+
 function abrirModal(idx) {
   const p = PRODUCTOS[idx];
   if (!p) return;
   crearModal();
   productoActual = p;
   fotoActual = 0;
+  varianteActual = 0;
 
   document.getElementById("mf-ref").innerHTML =
     `<span class="modal-cat">${escapar(p.categoria)}</span><span class="modal-cod">Ref. ${escapar(p.codigo)}</span>`;
@@ -173,8 +221,7 @@ function abrirModal(idx) {
   document.getElementById("mf-desc").textContent = p.descripcion || "";
   document.getElementById("mf-historia").textContent = p.historia || "";
   document.getElementById("mf-ocasion").textContent = p.ocasion || "";
-  const wa = document.getElementById("mf-wa");
-  wa.href = linkWhatsApp(CONFIG.mensajeProducto(p));
+  pintarVariantes(p);
 
   const fotos = fotosDe(p);
   const thumbs = document.getElementById("mf-thumbs");

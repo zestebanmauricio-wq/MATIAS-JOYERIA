@@ -20,14 +20,18 @@
                   assets/img/productos/<carpeta-del-producto>/
                   (01.jpg, 02.jpg, 03.jpg...). Con una sola foto se
                   muestra sola; con varias salen miniaturas.
+     variantes  : opcional — varias versiones/colores del mismo producto:
+                  [{ nombre: "Hilo rojo", fotos: [".../rojo-01.jpg"] },
+                   { nombre: "Hilo negro", fotos: [".../negro-01.jpg"] }]
+                  En la ficha aparecen botones para cambiar de color.
    ============================================================ */
 
 const CONFIG = {
   marca: "Matías Joyería",
   whatsapp: "573126391377",
   moneda: "COP",
-  mensajeProducto: (p) =>
-    `Hola ${CONFIG.marca} ✨ Quiero la *${p.nombre}* (Ref. ${p.codigo})` +
+  mensajeProducto: (p, variante) =>
+    `Hola ${CONFIG.marca} ✨ Quiero la *${p.nombre}*${variante ? " (" + variante + ")" : ""} (Ref. ${p.codigo})` +
     `${p.precio ? " — " + formatearPrecio(p.precio) : ""}. ¿Está disponible?`,
   mensajeGeneral: "Hola Matías Joyería ✨ Quiero información sobre sus manillas y dijes de oro laminado 18k.",
 };
@@ -205,32 +209,23 @@ const PRODUCTOS = [
     ocasion:
       "Ideal para exámenes, entrevistas, proyectos nuevos o para quien quiere un empujón de suerte sin dejar el dorado. Regalo favorito para amigas, hijas y compañeras.",
     etiqueta: "Nuevo",
+    precio: 110000,
     fotos: ["assets/img/productos/dije-clover-verde-dorado/01.jpg"],
   },
   {
     codigo: "MJ-14",
-    nombre: "Manilla dije de cruz · hilo rojo",
+    nombre: "Manilla dije de cruz",
     categoria: "Con dije",
-    precio: null,
-    descripcion: "Dije de cruz en oro laminado 18k con balines a los lados, tejido sobre hilo rojo.",
+    precio: 135000,
+    descripcion: "Dije de cruz en oro laminado 18k con balines a los lados. Disponible en hilo rojo o hilo negro.",
     historia:
-      "La cruz es el símbolo de fe más conocido: representa protección, bendición y la confianza de que no se camina solo. En oro laminado 18k sobre hilo rojo, se lleva como un recordatorio diario de fe y resguardo.",
+      "La cruz es el símbolo de fe más conocido: representa protección, bendición y la confianza de que no se camina solo. En oro laminado 18k con balines a los lados, se lleva como un recordatorio diario de fe y resguardo.",
     ocasion:
-      "Regalo tradicional para bautizos, primeras comuniones, confirmaciones y cumpleaños. También para quien viaja o empieza una etapa y quiere llevar su fe puesta.",
+      "Regalo tradicional para bautizos, primeras comuniones, confirmaciones y cumpleaños. También para quien viaja o empieza una etapa y quiere llevar su fe puesta. Elige el color de hilo según el estilo de quien la va a llevar: rojo con más energía, negro más sobrio y elegante.",
     etiqueta: "",
-    fotos: ["assets/img/productos/dije-cruz-rojo/01.jpg"],
-  },
-  {
-    codigo: "MJ-15",
-    nombre: "Manilla dije de cruz · hilo negro",
-    categoria: "Con dije",
-    precio: null,
-    descripcion: "Dije de cruz en oro laminado 18k con balines dorados, tejido sobre hilo negro.",
-    historia:
-      "La misma cruz de fe y protección, ahora sobre hilo negro: un contraste sobrio que la vuelve elegante y fácil de combinar con cualquier estilo.",
-    ocasion:
-      "Para el diario, para el trabajo o como regalo para hombres y mujeres que prefieren algo discreto. Ideal también para bautizos, confirmaciones y primeras comuniones.",
-    etiqueta: "",
-    fotos: ["assets/img/productos/dije-cruz-negro/01.jpg"],
+    variantes: [
+      { nombre: "Hilo rojo", fotos: ["assets/img/productos/dije-cruz/rojo-01.jpg"] },
+      { nombre: "Hilo negro", fotos: ["assets/img/productos/dije-cruz/negro-01.jpg"] },
+    ],
   },
 ];
