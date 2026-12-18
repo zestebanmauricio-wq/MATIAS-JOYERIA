@@ -177,13 +177,16 @@ const PRODUCTOS = [
     nombre: "Manilla dije clover verde",
     categoria: "Con dije",
     precio: 110000,
-    descripcion: "Trébol de cuatro hojas en oro laminado 18k con piedra verde, sobre hilo arena.",
+    descripcion: "Trébol de cuatro hojas en oro laminado 18k con piedra verde, tejido a mano. Toca para ver el dije desde otra posición.",
     historia:
       "El trébol de cuatro hojas es el amuleto de la buena suerte por excelencia: cada hoja representa una cosa distinta — fe, esperanza, amor y suerte. En verde, el tono de la naturaleza, se le atribuye además la energía de la renovación y el crecimiento.",
     ocasion:
       "Ideal para exámenes, entrevistas, proyectos nuevos o simplemente para quien quiere un empujón de suerte. Es el detalle favorito para regalar a amigas, hijas y compañeras.",
     etiqueta: "",
-    fotos: ["assets/img/productos/dije-clover-verde/01.jpg"],
+    fotos: [
+      "assets/img/productos/dije-clover-verde/01.jpg",
+      "assets/img/productos/dije-clover-verde/02.jpg",
+    ],
   },
   {
     codigo: "MJ-12",
@@ -200,20 +203,6 @@ const PRODUCTOS = [
   },
   {
     codigo: "MJ-13",
-    nombre: "Manilla dije clover verde · hilo dorado",
-    categoria: "Con dije",
-    precio: null,
-    descripcion: "Trébol de cuatro hojas con piedra verde sobre tejido dorado, con hilo dorado ajustable.",
-    historia:
-      "El trébol de cuatro hojas es el amuleto de la buena suerte por excelencia: cada hoja representa fe, esperanza, amor y suerte. Aquí el tejido y el hilo también son dorados, así que la pieza se ve como una joya completa de un solo tono.",
-    ocasion:
-      "Ideal para exámenes, entrevistas, proyectos nuevos o para quien quiere un empujón de suerte sin dejar el dorado. Regalo favorito para amigas, hijas y compañeras.",
-    etiqueta: "Nuevo",
-    precio: 110000,
-    fotos: ["assets/img/productos/dije-clover-verde-dorado/01.jpg"],
-  },
-  {
-    codigo: "MJ-14",
     nombre: "Manilla dije de cruz",
     categoria: "Con dije",
     precio: 135000,
