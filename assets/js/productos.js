@@ -218,7 +218,7 @@ const PRODUCTOS = [
     ocasion:
       "Regalo tradicional para bautizos, primeras comuniones, confirmaciones y cumpleaños. También para quien viaja o empieza una etapa y quiere llevar su fe puesta.",
     etiqueta: "",
-    fotos: ["assets/img/productos/dije-cruz-rojo/01.jpg", "assets/img/productos/dije-cruz-rojo/02.jpg"],
+    fotos: ["assets/img/productos/dije-cruz-rojo/01.jpg"],
   },
   {
     codigo: "MJ-15",
