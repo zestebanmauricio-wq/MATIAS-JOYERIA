@@ -182,6 +182,36 @@ pagetitle: "Matías Joyería · Oro laminado 18k"
   </div>
 </section>
 
+<!-- ===================== REDES ===================== -->
+<section class="seccion" id="redes" style="background:#0a0a0a;border-top:1px solid var(--linea)">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow" style="text-align:center">Síguenos</div>
+      <h2 class="seccion-titulo">Nuestras <span class="oro-texto">redes</span></h2>
+      <div class="linea-oro"></div>
+      <p class="seccion-sub">Diseños nuevos, colores de hilo y promociones antes que nadie.</p>
+    </div>
+    <div class="redes-grid">
+      <a class="red-card reveal" href="https://www.instagram.com/joyeria__matias" target="_blank" rel="noopener">
+        <i class="bi bi-instagram"></i>
+        <strong>Instagram</strong>
+        <span>@joyeria__matias</span>
+      </a>
+      <a class="red-card reveal" href="https://www.facebook.com/" target="_blank" rel="noopener" data-red="facebook">
+        <i class="bi bi-facebook"></i>
+        <strong>Facebook</strong>
+        <span>Joyería Matías</span>
+      </a>
+      <a class="red-card reveal" href="https://www.tiktok.com/@joyeria_matias" target="_blank" rel="noopener">
+        <i class="bi bi-tiktok"></i>
+        <strong>TikTok</strong>
+        <span>@joyeria_matias</span>
+      </a>
+    </div>
+    <p class="catalogo-nota reveal">Etiquétanos en tus fotos con <strong style="color:var(--oro);font-weight:500">#MatíasJoyería</strong> — nos encanta ver nuestras piezas puestas.</p>
+  </div>
+</section>
+
 <!-- ===================== CTA FINAL ===================== -->
 <section class="cta-final">
   <div class="wrap">

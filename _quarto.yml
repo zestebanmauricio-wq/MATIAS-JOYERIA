@@ -29,9 +29,11 @@ website:
         href: "#como-comprar"
       - text: "Preguntas"
         href: "#preguntas"
+      - text: "Redes"
+        href: "#redes"
     right:
       - text: "WhatsApp"
-        href: "https://wa.me/573000000000"
+        href: "https://wa.me/573126391377"
         aria-label: "Escribir por WhatsApp"
   page-footer:
     background: "#050505"
