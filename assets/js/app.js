@@ -132,7 +132,7 @@ function crearModal() {
           <a id="mf-wa" class="btn-oro modal-wa" target="_blank" rel="noopener">
             <i class="bi bi-whatsapp"></i> Pedir por WhatsApp
           </a>
-          <p class="modal-nota"><i class="bi bi-shield-check"></i> Garantía de 1 año · Envíos nacionales · Oro laminado 18k</p>
+          <p class="modal-nota"><i class="bi bi-shield-check"></i> Garantía de 2 años · Envíos nacionales · Oro laminado 18k</p>
         </div>
       </div>
     </div>`;
