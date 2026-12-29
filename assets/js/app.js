@@ -253,11 +253,20 @@ function cerrarModal() {
 /* ---------------- Enlaces generales y reveal ---------------- */
 function pintarEnlaces() {
   document.querySelectorAll("a[data-wa]").forEach((a) => {
-    a.href = linkWhatsApp(CONFIG.mensajeGeneral);
-    a.target = "_blank";
-    a.rel = "noopener";
+    a.setAttribute("href", linkWhatsApp(CONFIG.mensajeGeneral));
+    a.setAttribute("target", "_blank");
+    a.setAttribute("rel", "noopener");
   });
 }
+
+// Quarto/otros scripts reescriben los href="#" al cargar; para que el botón
+// nunca falle, además del href se atiende el clic directamente.
+document.addEventListener("click", (e) => {
+  const a = e.target.closest && e.target.closest("a[data-wa]");
+  if (!a) return;
+  e.preventDefault();
+  window.open(linkWhatsApp(CONFIG.mensajeGeneral), "_blank", "noopener");
+});
 
 let observador;
 function activarReveal() {
@@ -280,6 +289,10 @@ document.addEventListener("DOMContentLoaded", () => {
   pintarEnlaces();
   crearModal();
   activarReveal();
+  window.addEventListener("load", () => {
+    pintarEnlaces();
+    setTimeout(pintarEnlaces, 400);
+  });
 
   // Abrir la ficha al tocar una tarjeta (sin abrir la del botón de WhatsApp)
   document.getElementById("grid-productos").addEventListener("click", (e) => {

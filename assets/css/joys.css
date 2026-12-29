@@ -222,6 +222,12 @@ main.content { padding: 0 !important; max-width: 100% !important; width: 100% !i
 .chip.activo { background: var(--oro); border-color: var(--oro); color: #0a0a0a; font-weight: 500; }
 
 .grid-productos { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 1.6rem; }
+.catalogo-deslizar {
+  display: none; align-items: center; justify-content: center; gap: .5rem;
+  font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; color: var(--texto-suave);
+  margin: -1.2rem 0 1.2rem;
+}
+.catalogo-deslizar i { color: var(--oro); }
 .tarjeta {
   background: linear-gradient(180deg, #121212 0%, #0c0c0c 100%);
   border: 1px solid rgba(212, 175, 55, .16);
@@ -476,4 +482,36 @@ body.modal-abierto { overflow: hidden; }
   .franja-item { justify-content: flex-start; }
   .grid-productos { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; }
   .navbar-brand .navbar-title { font-size: 1.15rem; letter-spacing: .2em; }
+}
+
+/* ---------- Celular: catálogo en carrusel horizontal (solo se desliza esa franja) ---------- */
+@media (max-width: 767px) {
+  .redes-grid { grid-template-columns: 1fr; gap: .8rem; }
+  .red-card { flex-direction: row; justify-content: flex-start; text-align: left; padding: 1rem 1.2rem; gap: 1rem; }
+  .red-card i { font-size: 1.6rem; }
+  .red-card strong { font-size: 1.25rem; }
+  .red-card span { margin-left: auto; }
+
+  .grid-productos {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 1rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    padding: .2rem 1.5rem .9rem;
+    margin: 0 -1.5rem;
+    scroll-padding-left: 1.5rem;
+  }
+  .grid-productos .tarjeta {
+    flex: 0 0 76%;
+    max-width: 300px;
+    scroll-snap-align: center;
+  }
+  .grid-productos::-webkit-scrollbar { height: 4px; }
+  .grid-productos::-webkit-scrollbar-thumb { background: rgba(212, 175, 55, .45); border-radius: 4px; }
+  .grid-productos .vacio { flex: 1 0 100%; }
+  .catalogo-deslizar { display: flex; }
 }
