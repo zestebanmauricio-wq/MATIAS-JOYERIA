@@ -515,3 +515,9 @@ body.modal-abierto { overflow: hidden; }
   .grid-productos .vacio { flex: 1 0 100%; }
   .catalogo-deslizar { display: flex; }
 }
+
+/* Navbar en pantallas pequeñas: solo el emblema, sin texto para que no se corte */
+@media (max-width: 480px) {
+  .navbar-brand .navbar-title { display: none; }
+  .navbar-brand img { height: 34px; }
+}
