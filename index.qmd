@@ -19,7 +19,7 @@ pagetitle: "Matías Joyería · Oro laminado 18k"
         <a href="#" data-wa class="btn-oro-outline"><i class="bi bi-whatsapp"></i> Escríbenos</a>
       </div>
       <div class="hero-sellos">
-        <span><i class="bi bi-shield-check"></i> Garantía 1 año</span>
+        <span><i class="bi bi-shield-check"></i> Garantía 2 años</span>
         <span><i class="bi bi-truck"></i> Envíos nacionales</span>
         <span><i class="bi bi-award"></i> Oro laminado 18k</span>
       </div>
@@ -45,7 +45,7 @@ pagetitle: "Matías Joyería · Oro laminado 18k"
         <strong>Instagram</strong>
         <span>@joyeria__matias</span>
       </a>
-      <a class="red-card reveal" href="https://www.facebook.com/" target="_blank" rel="noopener" data-red="facebook">
+      <a class="red-card reveal" href="https://www.facebook.com/share/1DT1QyuhVq/" target="_blank" rel="noopener" data-red="facebook">
         <i class="bi bi-facebook"></i>
         <strong>Facebook</strong>
         <span>Joyería Matías</span>
@@ -65,7 +65,7 @@ pagetitle: "Matías Joyería · Oro laminado 18k"
   <div class="wrap">
     <div class="franja-item reveal">
       <i class="bi bi-patch-check"></i>
-      <div><strong>1 año de garantía</strong><small>Tonalidad, hilo y nudos</small></div>
+      <div><strong>2 años de garantía</strong><small>Tonalidad, hilo y nudos</small></div>
     </div>
     <div class="franja-item reveal">
       <i class="bi bi-gem"></i>
@@ -114,8 +114,8 @@ pagetitle: "Matías Joyería · Oro laminado 18k"
       <div class="tarjeta-garantia reveal tarjeta-garantia-ancha">
         <span class="num">01</span>
         <i class="bi bi-shield-check"></i>
-        <h3>Garantía de 1 año</h3>
-        <p>Nuestros balines y dijes son de oro laminado 18k de la mejor calidad y cuentan con <strong style="color:var(--texto);font-weight:400">1 año de garantía por cambio de tonalidad natural</strong>. Esa garantía incluye, durante todo el año, el <strong style="color:var(--texto);font-weight:400">cambio de hilo gratis</strong>: puedes cambiar el color y elegir un estilo de nudo diferente.</p>
+        <h3>Garantía de 2 años</h3>
+        <p>Nuestros balines y dijes son de oro laminado 18k de la mejor calidad y cuentan con <strong style="color:var(--texto);font-weight:400">2 años de garantía por cambio de tonalidad natural</strong>. Esa garantía incluye, durante todo ese tiempo, el <strong style="color:var(--texto);font-weight:400">cambio de hilo gratis</strong>: puedes cambiar el color y elegir un estilo de nudo diferente.</p>
         <ul class="lista-check">
           <li><i class="bi bi-check2"></i> Cambio de tonalidad natural de balines y dijes</li>
           <li><i class="bi bi-check2"></i> Cambio de hilo gratis: color y estilo de nudo</li>
@@ -167,7 +167,7 @@ pagetitle: "Matías Joyería · Oro laminado 18k"
       <div class="paso reveal">
         <div class="n">3</div>
         <h3>Recíbela en casa</h3>
-        <p>Hacemos tu pedido y lo enviamos a tu ciudad. Activamos tu garantía de 1 año desde la entrega.</p>
+        <p>Hacemos tu pedido y lo enviamos a tu ciudad. Activamos tu garantía de 2 años desde la entrega.</p>
       </div>
     </div>
     <div style="text-align:center;margin-top:2.8rem" class="reveal">
@@ -190,8 +190,8 @@ pagetitle: "Matías Joyería · Oro laminado 18k"
         <p>Es una joya con una base metálica cubierta por varias capas de oro de 18 kilates, mucho más resistente que el baño de oro convencional y con un color duradero. En Matías Joyería trabajamos con oro laminado 18k de la mejor calidad.</p>
       </details>
       <details>
-        <summary>¿Qué cubre la garantía de 1 año?</summary>
-        <p>La garantía de 1 año cubre el cambio de tonalidad natural de los balines y dijes, e incluye el cambio de hilo gratis durante ese mismo año: puedes cambiar el color y elegir un estilo de nudo diferente.</p>
+        <summary>¿Qué cubre la garantía de 2 años?</summary>
+        <p>La garantía de 2 años cubre el cambio de tonalidad natural de los balines y dijes, e incluye el cambio de hilo gratis durante ese mismo tiempo: puedes cambiar el color y elegir un estilo de nudo diferente.</p>
       </details>
       <details>
         <summary>¿Puedo elegir el color del hilo y el tipo de nudo?</summary>
