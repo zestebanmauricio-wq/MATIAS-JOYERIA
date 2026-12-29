@@ -30,6 +30,36 @@ pagetitle: "Matías Joyería · Oro laminado 18k"
   </div>
 </section>
 
+<!-- ===================== REDES ===================== -->
+<section class="seccion" id="redes" style="background:#0a0a0a;border-top:1px solid var(--linea)">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow" style="text-align:center">Síguenos</div>
+      <h2 class="seccion-titulo">Nuestras <span class="oro-texto">redes</span></h2>
+      <div class="linea-oro"></div>
+      <p class="seccion-sub">Diseños nuevos, colores de hilo y promociones antes que nadie.</p>
+    </div>
+    <div class="redes-grid">
+      <a class="red-card reveal" href="https://www.instagram.com/joyeria__matias" target="_blank" rel="noopener">
+        <i class="bi bi-instagram"></i>
+        <strong>Instagram</strong>
+        <span>@joyeria__matias</span>
+      </a>
+      <a class="red-card reveal" href="https://www.facebook.com/" target="_blank" rel="noopener" data-red="facebook">
+        <i class="bi bi-facebook"></i>
+        <strong>Facebook</strong>
+        <span>Joyería Matías</span>
+      </a>
+      <a class="red-card reveal" href="https://www.tiktok.com/@joyeria_matias" target="_blank" rel="noopener">
+        <i class="bi bi-tiktok"></i>
+        <strong>TikTok</strong>
+        <span>@joyeria_matias</span>
+      </a>
+    </div>
+    <p class="catalogo-nota reveal">Etiquétanos en tus fotos con <strong style="color:var(--oro);font-weight:500">#MatíasJoyería</strong> — nos encanta ver nuestras piezas puestas.</p>
+  </div>
+</section>
+
 <!-- ===================== FRANJA CONFIANZA ===================== -->
 <section class="franja">
   <div class="wrap">
@@ -62,6 +92,7 @@ pagetitle: "Matías Joyería · Oro laminado 18k"
       <p class="seccion-sub">Cada pieza se elige contigo: dije, color de hilo y estilo de nudo. Toca una manilla para ver su significado, ocasiones ideales y pedirla por WhatsApp.</p>
     </div>
     <div class="filtros" id="filtros"></div>
+    <div class="catalogo-deslizar"><i class="bi bi-arrow-left-right"></i> Desliza para ver más</div>
     <div class="grid-productos" id="grid-productos"></div>
     <p class="catalogo-nota reveal">
       ¿No ves el diseño que buscas? Escríbenos: tenemos <strong style="color:var(--oro);font-weight:500">variedad de dijes y estilos de nudos</strong> para armar tu manilla a tu gusto.
@@ -172,43 +203,13 @@ pagetitle: "Matías Joyería · Oro laminado 18k"
       </details>
       <details>
         <summary>¿Cómo cuido mi manilla?</summary>
-        <p>Evita el contacto con perfumes, cremas, cloro y agua de mar; quítatela para dormir, bañarte o hacer ejercicio. Guárdala seca en su bolsita. Así conserva su brillo y el hilo se mantiene firme por más tiempo.</p>
+        <p>Tu manilla es <strong style="color:var(--texto);font-weight:400">apta para agua, mar y piscina</strong>. Para que luzca impecable por más tiempo, evita el contacto directo con perfumes, cremas y químicos fuertes, y sécala con un paño suave después de usarla. Guárdala en su bolsita cuando no la lleves puesta.</p>
       </details>
       <details>
         <summary>¿Cómo hago mi pedido?</summary>
         <p>Elige la pieza en el catálogo, ábrela para ver su detalle y toca “Pedir por WhatsApp”; también puedes escribirnos directo. Te confirmamos disponibilidad, precio y envío, y armamos tu pedido.</p>
       </details>
     </div>
-  </div>
-</section>
-
-<!-- ===================== REDES ===================== -->
-<section class="seccion" id="redes" style="background:#0a0a0a;border-top:1px solid var(--linea)">
-  <div class="wrap">
-    <div class="reveal">
-      <div class="eyebrow" style="text-align:center">Síguenos</div>
-      <h2 class="seccion-titulo">Nuestras <span class="oro-texto">redes</span></h2>
-      <div class="linea-oro"></div>
-      <p class="seccion-sub">Diseños nuevos, colores de hilo y promociones antes que nadie.</p>
-    </div>
-    <div class="redes-grid">
-      <a class="red-card reveal" href="https://www.instagram.com/joyeria__matias" target="_blank" rel="noopener">
-        <i class="bi bi-instagram"></i>
-        <strong>Instagram</strong>
-        <span>@joyeria__matias</span>
-      </a>
-      <a class="red-card reveal" href="https://www.facebook.com/" target="_blank" rel="noopener" data-red="facebook">
-        <i class="bi bi-facebook"></i>
-        <strong>Facebook</strong>
-        <span>Joyería Matías</span>
-      </a>
-      <a class="red-card reveal" href="https://www.tiktok.com/@joyeria_matias" target="_blank" rel="noopener">
-        <i class="bi bi-tiktok"></i>
-        <strong>TikTok</strong>
-        <span>@joyeria_matias</span>
-      </a>
-    </div>
-    <p class="catalogo-nota reveal">Etiquétanos en tus fotos con <strong style="color:var(--oro);font-weight:500">#MatíasJoyería</strong> — nos encanta ver nuestras piezas puestas.</p>
   </div>
 </section>
 
